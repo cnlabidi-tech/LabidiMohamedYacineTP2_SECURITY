@@ -1,0 +1,7 @@
+fastapi
+pyotp
+requests
+passlib
+python-dotenv
+uvicorn
+httpx
